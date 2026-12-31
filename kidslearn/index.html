@@ -78,7 +78,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 12px;line-height:1.25}
 .plan.pro{border-color:var(--pink2);position:relative}
 .plan.pro::before{content:'추천';position:absolute;top:-14px;right:22px;background:var(--pink);color:#fff;border-radius:999px;padding:3px 14px;font-size:14px}
 .plan h3{margin:0;font-size:22px}
-.plan .amt{font-size:40px;margin:6px 0 2px}
+.plan .amt{font-size:40px;margin:6px 0 2px}.plan .year{margin:0 0 6px;font-size:16px}
 .plan .amt small{font-size:17px;color:var(--sub)}
 .plan ul{padding-left:20px;margin:14px 0 0;line-height:1.8}
 .fine{font-size:14px;color:var(--sub);margin-top:14px;max-width:860px}
@@ -95,7 +95,7 @@ footer nav{display:flex;gap:16px;margin-left:auto}
 .report{background:var(--card);border-radius:28px;padding:22px 24px;box-shadow:var(--sh);border:1px solid var(--line)}
 .report h3{margin:0 0 4px;font-size:20px}
 .report .who{font-size:14px;color:var(--sub);margin:0 0 14px}
-.bar{display:grid;grid-template-columns:96px 1fr 64px;gap:10px;align-items:center;font-size:15px;margin:8px 0}
+.bar{display:grid;grid-template-columns:96px 1fr 76px;gap:10px;align-items:center;font-size:15px;margin:8px 0}
 .bar i{display:block;height:12px;border-radius:99px;background:var(--line);overflow:hidden}
 .bar i b{display:block;height:100%;border-radius:99px;background:var(--mint)}
 .bar.help i b{background:var(--sun)}
@@ -133,7 +133,7 @@ footer nav{display:flex;gap:16px;margin-left:auto}
       <a class="store" href="https://play.google.com/store/apps/details?id=com.aurelstudio.kidslearn" aria-label="Google Play에서 받기"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Zm11.2 11.2 2.3 2.3-10.6 6.1 8.3-8.4Zm3.7-3.7 2.6 1.5c.8.5.8 1.6 0 2.1l-2.6 1.5-2.6-2.6 2.6-2.5ZM6.5 2.2l10.6 6.1-2.3 2.3-8.3-8.4Z"/></svg><div><small>다운로드하기</small><span>Google Play</span></div></a>
       <span class="store off" aria-label="App Store 출시 준비 중"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7ZM14.2 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4Z"/></svg><div><small>출시 준비 중</small><span>App Store</span></div></span>
     </div>
-    <p class="soon">Google Play에서 지금 받을 수 있어요 · 아이폰은 곧 만나요 · 처음 7일 무료 체험</p>
+    <p class="soon">Google Play에서 지금 받을 수 있어요 · 아이폰은 곧 만나요 · 처음 7일은 모든 놀이 무료, 그 뒤에도 하루 10분 무료</p>
   </div>
   <div class="mons" aria-hidden="true"><img src="img/m1_1.webp" alt=""><img src="img/k1_1.webp" alt=""><img src="img/e1_1.webp" alt=""></div>
 </div></div>
@@ -148,12 +148,12 @@ footer nav{display:flex;gap:16px;margin-left:auto}
     <div class="card"><div class="ic" style="background:#e6f8ee">✏️</div><h3 class="j">진짜 따라쓰기</h3><p>획 순서와 방향까지 확인해 주는 따라쓰기. 숫자·자음·모음·알파벳, 우리 가족 이름까지.</p></div>
     <div class="card"><div class="ic" style="background:#fff3cc">🧩</div><h3 class="j">손이 바쁜 놀이</h3><p>톡톡 세기, 그림자 맞추기, 퍼즐, 점 잇기, 색깔 바구니… 놀이마다 손놀림이 달라 지루하지 않아요.</p></div>
     <div class="card"><div class="ic" style="background:#f3e8ff">🥚</div><h3 class="j">계속하고 싶은 보상</h3><p>놀이를 마치면 몬스터 알을 받아 키우고, 방을 꾸며요. 매일 조금씩 하는 습관이 생겨요.</p></div>
-    <div class="card"><div class="ic" style="background:#ffe4ee">🛡️</div><h3 class="j">안심하고 맡기는 앱</h3><p>광고 없음, 외부 링크 막힘, 결제·설정은 부모님 확인 뒤에만. 기록은 기기 안에만 저장해요.</p></div>
+    <div class="card"><div class="ic" style="background:#ffe4ee">🛡️</div><h3 class="j">안심하고 맡기는 앱</h3><p>광고 없음, 외부 링크 막힘, 결제·설정은 부모님 확인 뒤에만. 기록은 저희 서버로 보내지 않아요.</p></div>
   </div>
 </div></section>
 
 <section id="new" style="background:color-mix(in srgb,var(--mint) 8%,var(--bg))"><div class="wrap">
-  <p class="kicker j">곧 업데이트</p>
+  <p class="kicker j">새 기능</p>
   <h2 class="j">놀기만 했는데, 성장 리포트가 와요</h2>
   <p class="lead">아이는 평소처럼 놀고, 부모님은 리포트로 확인해요. 무엇을 잘하고 어디를 도와주면 좋을지 영역별로 알려 줘요.</p>
   <div class="newgrid">
@@ -163,12 +163,12 @@ footer nav{display:flex;gap:16px;margin-left:auto}
       <div class="bar"><span>수 세기</span><i><b style="width:88%"></b></i><em>잘해요</em></div>
       <div class="bar"><span>첫소리 찾기</span><i><b style="width:80%"></b></i><em>잘해요</em></div>
       <div class="bar"><span>알파벳 소리</span><i><b style="width:64%"></b></i><em>자라는 중</em></div>
-      <div class="bar help"><span>받침 읽기</span><i><b style="width:38%"></b></i><em>도와줘요</em></div>
-      <div class="bar help"><span>시계 보기</span><i><b style="width:30%"></b></i><em>도와줘요</em></div>
+      <div class="bar help"><span>받침 읽기</span><i><b style="width:38%"></b></i><em>같이 해 봐요</em></div>
+      <div class="bar help"><span>시계 보기</span><i><b style="width:30%"></b></i><em>같이 해 봐요</em></div>
       <span class="tag">👍 수 세기가 빨라졌어요</span><span class="tag help">🤝 받침 있는 낱말을 같이 읽어 주세요</span>
     </div>
     <ul class="newlist">
-      <li><b>26개 영역별</b> 잘하는 것과 도와줄 것</li>
+      <li><b>26개 영역별</b> 잘하는 것과 같이 해 보면 좋은 것</li>
       <li><b>6개월 그래프</b>로 보는 우리 아이 변화</li>
       <li><b>5분 진단</b>으로 지금 수준 빠르게 확인</li>
       <li><b>오답 몬스터</b> — 틀린 문제를 1·3·7일 뒤에 다시 만나요</li>
@@ -240,8 +240,8 @@ footer nav{display:flex;gap:16px;margin-left:auto}
   <h2 class="j">아이 정보, 서버에 남기지 않아요</h2>
   <p class="lead">학습놀이는 아이 이름도, 학습 기록도 저희 서버로 보내지 않아요. 서버에 쌓아 둔 정보 자체가 없으니, 해킹 같은 서버 사고로 우리 아이 정보가 새어 나갈 걱정이 없어요.</p>
   <div class="grid3">
-    <div class="card"><div class="ic" style="background:#ffe9d6">📱</div><h3 class="j">모든 기록은 기기 안에만</h3><p>아이 이름·나이·학습 기록·부모님 녹음까지 이 기기 안에만 저장돼요. 앱을 지우면 함께 지워져요.</p></div>
-    <div class="card"><div class="ic" style="background:#e3f3ff">🙅</div><h3 class="j">회원가입·로그인 없음</h3><p>이메일도, 전화번호도, 비밀번호도 받지 않아요. 앱을 켜면 바로 시작해요.</p></div>
+    <div class="card"><div class="ic" style="background:#ffe9d6">📱</div><h3 class="j">기록은 쓰시는 기기에</h3><p>아이 이름과 학습 기록, 그림, 아이와 부모님의 목소리 녹음까지 쓰시는 기기에 저장해요. 앱을 지우면 기기에서 함께 지워져요. 휴대폰의 구글 백업을 켜 두셨다면 이름과 학습 기록은 부모님 본인의 구글 계정에도 담길 수 있어요.</p></div>
+    <div class="card"><div class="ic" style="background:#e3f3ff">🙅</div><h3 class="j">회원가입·로그인 없음</h3><p>이메일도, 전화번호도 묻지 않아요. 앱을 켜면 바로 시작해요.</p></div>
     <div class="card"><div class="ic" style="background:#ffe4ee">💳</div><h3 class="j">결제 정보도 받지 않아요</h3><p>구독 결제는 Google Play·App Store가 처리해요. 광고 ID·위치·연락처도 쓰지 않고, 누구에게도 정보를 팔거나 넘기지 않아요.</p></div>
   </div>
 </div></section>
@@ -249,12 +249,12 @@ footer nav{display:flex;gap:16px;margin-left:auto}
 <section id="price" style="background:color-mix(in srgb,var(--sky) 8%,var(--bg))"><div class="wrap">
   <p class="kicker j">요금</p>
   <h2 class="j">부담 없이 시작하세요</h2>
-  <p class="lead">무료로 일부 놀이를 계속 할 수 있고, 구독하면 모든 놀이가 열려요.</p>
+  <p class="lead">처음 7일은 모든 놀이가 무료예요. 그 뒤에도 하루 10분은 계속 무료이고, 구독하면 하루 10분 제한이 없어져요.</p>
   <div class="price">
-    <div class="plan"><h3 class="j">무료</h3><div class="amt j">0원</div><ul><li>과목마다 나이에 맞는 놀이 3가지</li><li>꼬마 놀이 3가지 · 풍선 · 짝 맞추기</li><li>숫자·자음·모음·알파벳 따라쓰기</li><li>색칠·피아노·그림책 일부</li></ul></div>
-    <div class="plan pro"><h3 class="j">전체 이용권</h3><div class="amt j">3,000원 <small>/ 월</small></div><ul><li><b>처음 7일 무료 체험</b></li><li>140가지 놀이 전부 · 동화 30권</li><li>모험 지도·몬스터 배틀·같이 하기</li><li>형제자매 프로필 함께 사용</li><li>성장 리포트·30일 코스·발달 놀이 <small>(곧 업데이트)</small></li></ul></div>
+    <div class="plan"><h3 class="j">무료</h3><div class="amt j">0원</div><ul><li><b>처음 7일은 시간 제한 없이</b></li><li>그 뒤에는 이 기기에서 하루 10분</li><li>모든 놀이·동화·30일 코스를 똑같이</li><li>성장 편지와 리포트도 함께</li></ul></div>
+    <div class="plan pro"><h3 class="j">전체 이용권</h3><div class="amt j">3,900원 <small>/ 월</small></div><p class="year">또는 39,000원 / 년 (한 달 3,250원꼴)</p><ul><li><b>하루 10분 제한이 없어져요</b></li><li>하루에 몇 분 놀지는 부모님이 정해요</li><li>구독 하나로 형제자매가 함께, 같은 스토어 계정이면 다른 기기에서도</li></ul></div>
   </div>
-  <p class="fine">구독은 Google Play / App Store 계정으로 결제돼요. 무료 체험이 끝나면 매달 자동 갱신되며, 체험 기간에 해지하면 요금이 청구되지 않아요. 해지는 스토어의 구독 관리에서 언제든 할 수 있어요. 무료 체험은 계정당 한 번 제공돼요.</p>
+  <p class="fine">구독은 Google Play / App Store 계정으로 결제돼요. 월간은 매달, 연간은 1년마다 자동으로 갱신돼요. 결제 창에 무료 기간이 나오는 요금제는 그 기간이 끝난 뒤 첫 요금이 나가고, 무료 기간 안에 해지하면 요금이 나가지 않아요. 무료 기간은 계정마다 한 번이에요. 실제 금액은 결제 창에 나오는 스토어 가격을 따라요. 해지는 Play 스토어 → 프로필 → 결제 및 정기 결제 → 정기 결제에서 언제든 할 수 있어요.</p>
 </div></section>
 
 <section id="faq"><div class="wrap" style="max-width:860px">
@@ -262,18 +262,19 @@ footer nav{display:flex;gap:16px;margin-left:auto}
   <h2 class="j">궁금한 점</h2>
   <div class="faq">
     <details><summary>글을 못 읽는 아이도 할 수 있나요?</summary><p>네. 5살 이하는 글자 대신 그림 보기로 바뀌고, 모든 문제와 보기를 목소리로 읽어 줘요. 글자 보기에는 🔊 단추가 있어 눌러서 들어 볼 수 있어요.</p></details>
-    <details><summary>인터넷이 없어도 되나요?</summary><p>네. 그림과 목소리가 모두 앱 안에 들어 있어 비행기·차 안에서도 할 수 있어요. 구독 확인을 위해 가끔 인터넷에 연결해 주세요(마지막 확인 뒤 7일까지 오프라인 이용 가능).</p></details>
-    <details><summary>형제·자매가 같이 쓸 수 있나요?</summary><p>한 기기에서 아이마다 프로필을 만들 수 있고, 하나의 구독으로 모든 프로필이 함께 이용해요. '같이 하기'로 번갈아 문제를 풀 수도 있어요.</p></details>
+    <details><summary>인터넷이 없어도 되나요?</summary><p>네. 그림과 목소리가 모두 앱 안에 들어 있어 비행기·차 안에서도 할 수 있어요. 구독하셨다면 구독 확인을 위해 일주일에 한 번은 인터넷에 연결해 주세요. 7일이 넘으면 다시 연결할 때까지 하루 10분 무료로 바뀌어요.</p></details>
+    <details><summary>형제·자매가 같이 쓸 수 있나요?</summary><p>한 기기에서 아이마다 프로필을 만들 수 있고, 하나의 구독으로 모든 프로필이 함께 이용해요. 같은 스토어 계정이면 다른 기기에서도 쓸 수 있어요. '같이 하기'로 번갈아 문제를 풀 수도 있어요.</p></details>
     <details><summary>로그인이나 회원가입이 필요한가요?</summary><p>아니요. 회원가입 없이 바로 시작해요. 구독은 Google Play·App Store 계정에 저장되어, 앱을 다시 설치하거나 새 기기에서도 같은 계정이면 '구매 복원'으로 그대로 이어져요.</p></details>
-    <details><summary>기기를 바꾸면 학습 기록은 어떻게 되나요?</summary><p>아이 개인정보를 서버에 보내지 않기 위해 학습 기록(별·몬스터·진도)은 기기 안에만 저장해요. 그래서 새 기기로 기록이 자동으로 옮겨지지는 않아요. 구독은 계정으로 그대로 이어져요.</p></details>
-    <details><summary>아이가 실수로 결제할 수 있나요?</summary><p>아니요. 결제 화면과 부모님 메뉴는 어른만 풀 수 있는 곱셈 문제를 맞혀야 열려요. 스토어 결제 확인도 한 번 더 거쳐요.</p></details>
-    <details><summary>성장 리포트는 어떻게 만들어지나요?</summary><p>아이가 놀이에서 푼 문제 기록을 기기 안에서 영역별로 모아, 잘하는 것과 도와주면 좋을 것을 보여 줘요. 리포트도 서버로 보내지 않아요. 곧 업데이트로 만나요.</p></details>
-    <details><summary>어떤 정보를 수집하나요?</summary><p>저희 서버로 보내는 정보는 없어요. 아이 이름과 학습 기록은 기기 안에만 저장돼요. 자세한 내용은 <a href="../privacy/kidslearn/">개인정보처리방침</a>을 확인해 주세요.</p></details>
-    <details><summary>구독 해지는 어떻게 하나요?</summary><p>안드로이드: Play 스토어 → 프로필 → 결제 및 정기 결제 → 정기 결제. 아이폰: 설정 → 이름 → 구독. 앱의 부모님 메뉴 → 💳 구독에서도 바로 갈 수 있어요.</p></details>
+    <details><summary>기기를 바꾸면 학습 기록은 어떻게 되나요?</summary><p>아이 정보를 저희 서버에 보내지 않기 위해 학습 기록은 쓰시는 기기에 저장해요. 부모님 메뉴 → 기록 지키기에서 '기록 내보내기'로 파일을 만들거나 '다른 기기로 기록 옮기기'로 새 기기에 옮길 수 있어요. 구글 백업을 켜 두셨다면 새 휴대폰을 처음 설정할 때 함께 옮겨질 수도 있어요. 목소리 녹음은 파일이나 기기 옮기기로는 옮겨지지 않아요. 구독은 같은 스토어 계정이면 그대로 이어져요.</p></details>
+    <details><summary>아이가 실수로 결제할 수 있나요?</summary><p>결제 화면과 부모님 메뉴는 곱셈 문제나 부모님이 정한 비밀번호를 맞혀야 열려요. 곱셈을 아는 아이가 있으면 부모님 메뉴에서 비밀번호를 정해 두세요. 그 뒤에도 스토어의 결제 창에서 한 번 더 확인해요.</p></details>
+    <details><summary>성장 리포트는 어떻게 만들어지나요?</summary><p>아이가 놀이에서 푼 문제 기록을 기기 안에서 영역별로 모아, 잘하는 것과 도와주면 좋을 것을 보여 줘요. 리포트도 서버로 보내지 않아요.</p></details>
+    <details><summary>어떤 정보를 수집하나요?</summary><p>저희 서버로 보내는 정보는 없어요. 아이 이름과 학습 기록, 그림과 목소리 녹음은 쓰시는 기기에 저장돼요. 자세한 내용은 <a href="../privacy/kidslearn/">개인정보처리방침</a>을 확인해 주세요.</p></details>
+    <details><summary>무료로는 얼마나 할 수 있나요?</summary><p>앱을 처음 켠 날부터 7일은 모든 놀이를 시간 제한 없이 할 수 있어요. 결제 정보를 넣지 않아도 돼요. 그 뒤에도 이 기기에서 하루 10분은 모든 놀이가 계속 무료예요. 아이가 여럿이면 10분을 함께 써요.</p></details>
+    <details><summary>구독 해지는 어떻게 하나요?</summary><p>안드로이드: Play 스토어 → 프로필 → 결제 및 정기 결제 → 정기 결제. 아이폰: 설정 → 이름 → 구독. 앱의 부모님 메뉴 → 구독에서도 바로 갈 수 있어요. 앱을 지우는 것만으로는 해지되지 않아요.</p></details>
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>© 2026 Aurel Studio · 학습놀이</span>
+<footer><div class="wrap"><span>© 2026 Flovit Studio · 학습놀이</span>
   <nav><a href="../privacy/kidslearn/">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="support.html">문의</a></nav></div></footer>
 </body>
 </html>
